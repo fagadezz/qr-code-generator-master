@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.red {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    z-index: -1;
+
+}
+
+.general {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: white;
+    text-align: center;
+}
+
+.logo {
+    width: 120px;
+    margin-bottom: 400px;
+    position: fixed;
+}
+
+.input-container {
+    display: flex;
+    align-items: center;
+    width: 440px;
+    margin-bottom: 190px;
+    position: fixed;
+
+
+}
+
+input::placeholder {
+    color: white;
+
+}
+
+.resul {
+    margin-top: 300px;
+
+
+    width: 220px;
+    height: 210px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 60px;
+}
+
+.input-container input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid blue;
+    border-right: none;
+    border-radius: 8px;
+    outline: none;
+    color: white;
+    background-color: black;
+
+}
+
+.input-container button {
+    padding: 11px 16px;
+    border: 1px solid blue;
+    background-color: rgb(41, 41, 243);
+    border-radius: 10px;
+    color: white;
+    width: 100px;
+    margin-left: -103px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.input-container button:hover {
+    background-color: #2980b9;
+
+}
+
+.recherche {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+    gap: 100px;
+}
+
+.btn2 {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    color: white;
+    width: 200px;
+    border-radius: 15px;
+    background-color: rgb(48, 48, 235);
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    display: none;
+}
+
+.btn2 img {
+    position: absolute;
+    right: 15px;
+    width: 20px;
+    height: 20px;
+}
+
+.qr-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff0d;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    position: fixed;
+    margin: 30px auto;
+    margin-top: -110px;
+    border-radius: 800px;
+
+}
+
+.ma-classe {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: block;
+    width: 260px;
+    height: 260px;
+
+
+}
